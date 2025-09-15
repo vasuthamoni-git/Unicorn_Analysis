@@ -50,7 +50,9 @@ Google Colab → Notebook environment
 
 🔹 How to Run the Project:
 Clone the repo:
+
 "git clone https://github.com/your-username/unicorn_analysis.git"
+
 \*Open unicorn_analysis.ipynb in Jupyter Notebook or Google Colab.
   Run all cells to reproduce cleaning, EDA, and visualizations.*\
 
